@@ -1,0 +1,16 @@
+
+package promedio;
+
+import javax.swing.JOptionPane;
+
+public class Promedio {
+
+ 
+    public static void main(String[] args) {
+        
+        Double numerol = Double.parseDouble(JOptionPane.showInputDialog("ingrese numero uno"));
+         Double numero2 = Double.parseDouble(JOptionPane.showInputDialog("ingrese numero dos"));
+          Double numero3 = Double.parseDouble(JOptionPane.showInputDialog("ingrese numero tres"));
+          Double suma= numerol+numero2+numero3;
+          Double promedio=suma/3;
+          JOptionPane.showMessageDialog(null,"El promedio de tres numero es :"+promedio);
